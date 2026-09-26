@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Cormorant+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== ENVELOPE OPENING SCREEN ===== -->
+    <div class="envelope-screen" id="envelopeScreen" onclick="openEnvelope()">
+        <div class="envelope-container">
+            <img src="firstimage.png" alt="Wedding Envelope" class="envelope-image">
+        </div>
+        <p class="open-text">Tap to Open</p>
+    </div>
+
+    <!-- ===== VIDEO TRANSITION ===== -->
+    <div class="video-screen" id="videoScreen">
+        <video id="envelopeVideo" playsinline muted>
+            <source src="envvideo.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- ===== MAIN INVITATION ===== -->
+    <div class="invitation-content" id="invitationContent">
+
+        <!-- SECTION 1 — Image 1 (Dark Red Roses) -->
+        <section class="section-hero">
+            <img src="1.png" alt="" class="bg-image">
+            <div class="overlay"></div>
+            <div class="hero-content">
+                <!-- Rose Emblem Logo -->
+                <div class="hero-logo scroll-up">
+                    <img src="lg.png" alt="" class="hero-logo-img">
+                </div>
+
+                <h1 class="hero-names scroll-up">
+                    <span class="name-first">Celeste</span>
+                    <span class="and-text">and</span>
+                    <span class="name-second">Theo</span>
+                </h1>
+                <p class="hero-subtitle scroll-up">Are Getting Married</p>
+
+                <!-- Scroll Down Indicator -->
+                <div class="scroll-indicator">
+                    <span class="scroll-text">Scroll</span>
+                    <div class="scroll-arrow">
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ribbon sitting on top of the join between Section 1 & 2 -->
+        <div class="ribbon-join">
+            <img src="ctcp.png" alt="Cute Couple Illustration" class="ribbon-ctcp-img">
+            <img src="ribbon.png" alt="" class="ribbon-img">
+        </div>
+
+        <!-- SECTION 2 — Image 2 (Dark Maroon) — Family Invitation -->
+        <section class="section-details">
+            <img src="2.png" alt="" class="bg-image">
+            <div class="details-content">
+
+                <p class="invite-intro scroll-up">
+                    With the blessings of the Almighty,<br>
+                    we are delighted to invite you to<br>
+                    the wedding celebration of
+                </p>
+
+                <div class="divider scroll-up">
+                    <span class="divider-line"></span>
+                    <span class="divider-diamond">◆</span>
+                    <span class="divider-line"></span>
+                </div>
+
+                <!-- Groom Side -->
+                <div class="family-block scroll-up">
+                    <h2 class="family-name-heading">Theo</h2>
+                    <p class="family-subtext">Son of</p>
+                    <p class="parent-names">Mr. James & Mrs. Eleanor Bennett</p>
+                </div>
+
+                <p class="and-divider scroll-up">&</p>
+
+                <!-- Bride Side -->
+                <div class="family-block scroll-up">
+                    <h2 class="family-name-heading">Celeste</h2>
+                    <p class="family-subtext">Daughter of</p>
+                    <p class="parent-names">Mr. Richard & Mrs. Catherine Moreau</p>
+                </div>
+
+                <div class="divider scroll-up">
+                    <span class="divider-line"></span>
+                    <span class="divider-diamond">◆</span>
+                    <span class="divider-line"></span>
+                </div>
+
+                <p class="invite-closing scroll-up">
+                    Your gracious presence will be a blessing<br>
+                    and an honour to both our families.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- SECTION 3 — Image 3 (Cream/Beige) — Save the Date + Calendar + Countdown -->
+        <section class="section-savedate">
+            <img src="3.png" alt="" class="bg-image">
+            <div class="savedate-content">
+
+                <div class="savedate-heading scroll-up">
+                    <div class="savedate-line"><span class="savedate-initial">S</span><span class="savedate-rest">ave</span></div>
+                    <div class="savedate-line2">The Date</div>
+                    <div class="savedate-date">09.21.27</div>
+                </div>
+
+                <!-- Calendar Image -->
+                <div class="calendar-image-wrap scroll-up swing">
+                    <img src="calander.png" alt="September 2024" class="calendar-img">
+                </div>
+
+                <!-- Countdown -->
+                <div class="countdown-wrapper scroll-up">
+                    <p class="countdown-label">Counting Down To The Big Day</p>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-days">00</span>
+                            <span class="countdown-unit">Days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-hours">00</span>
+                            <span class="countdown-unit">Hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-mins">00</span>
+                            <span class="countdown-unit">Minutes</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-secs">00</span>
+                            <span class="countdown-unit">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floral Image -->
+                <div class="floral-decoration scroll-up">
+                    <img src="fl.png" alt="" class="floral-img">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 4 — Image 2 again (Dark Maroon) — Venue & Our Story -->
+        <section class="section-venue-story">
+            <img src="2.png" alt="" class="bg-image">
+            <div class="venue-story-content">
+                
+                <!-- FIRST HALF: VENUE -->
+                <div class="venue-block">
+                    <p class="section-script-title scroll-up">The</p>
+                    <h2 class="section-caps-title scroll-up">Venue</h2>
+
+                    <div class="venue-image-wrap scroll-up">
+                        <img src="venue.png" alt="Wedding Venue" class="venue-img">
+                    </div>
+
+                    <div class="venue-details scroll-up">
+                        <h3 class="venue-place-name">Villa Di Petraluce</h3>
+                        <p class="venue-address-line">Strada Provinciale 14, Loc. Petraluce</p>
+                        <p class="venue-address-line">53019 Castelnuovo Berardenga, Siena</p>
+                        <p class="venue-address-line">Tuscany, Italy</p>
+                    </div>
+
+                    <div class="venue-btn-wrap scroll-up">
+                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn-outline-map">
+                            Click to open route in Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <div class="divider scroll-up">
+                    <span class="divider-line"></span>
+                    <span class="divider-diamond">◆</span>
+                    <span class="divider-line"></span>
+                </div>
+
+                <!-- SECOND HALF: OUR STORY -->
+                <div class="story-block">
+                    <p class="section-script-title scroll-up">Our</p>
+                    <h2 class="section-caps-title scroll-up">Story</h2>
+
+                    <div class="cpl-image-wrap scroll-up">
+                        <img src="cpl.png" alt="Our Story" class="cpl-img">
+                    </div>
+
+                    <p class="story-quote scroll-up">
+                        "Every love story is beautiful, but ours is our favorite — from a simple smile to a forever kind of love."
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 5 — Image 4 (Cream Floral with Couple) — Send Blessings & Final Note -->
+        <section class="section-blessings">
+            <img src="4.png" alt="" class="bg-image">
+            <div class="blessings-content">
+
+                <!-- HEADING -->
+                <p class="blessings-script scroll-up">Send</p>
+                <h2 class="blessings-caps scroll-up">Blessings</h2>
+                <p class="blessings-subtext scroll-up">Leave your warm wishes and blessings for the happy couple</p>
+
+                <!-- BLESSING FORM -->
+                <form id="blessingForm" class="blessing-form scroll-up" onsubmit="handleBlessingSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" id="guestName" placeholder="Your Name" required class="blessing-input">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="guestMessage" placeholder="Write your heartfelt blessing..." rows="3" required class="blessing-textarea"></textarea>
+                    </div>
+                    <button type="submit" class="btn-send-blessing">Send Wishes</button>
+                </form>
+
+                <!-- HORIZONTAL SCROLLABLE BLESSINGS CONTAINER -->
+                <div class="blessings-scroller-wrap scroll-up">
+                    <p class="scroller-title">Recent Wishes & Blessings</p>
+                    <div class="blessings-slider" id="blessingsSlider">
+                        <!-- Populated dynamically via JS / LocalStorage -->
+                    </div>
+                </div>
+
+                <div class="celebration-divider scroll-up" style="margin: 35px 0 25px;">
+                    <span class="celebration-divider-line"></span>
+                    <span style="font-size: 10px; color: #8b6914;">◆</span>
+                    <span class="celebration-divider-line"></span>
+                </div>
+
+                <!-- FINAL NOTE OF INVITE -->
+                <div class="final-note scroll-up">
+                    <p class="final-note-script">We Can't Wait</p>
+                    <h3 class="final-note-caps">To Celebrate With You</h3>
+                    <p class="final-note-text">
+                        Your presence on our special day will make our celebration truly complete. Thank you for being a cherished part of our journey and love story.
+                    </p>
+                    <p class="final-signature">With love & gratitude,<br><span>Celeste & Theo</span></p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
